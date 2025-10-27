@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#font-logo{
+    font-size: 50px;
+}
+#float-img{
+    float: left;
+}
+header{
+    background-color: white;
+    margin-bottom: 30px;
+}
+main{
+    background-color: white;
+    margin: 0 auto;
+    width: 50%;
+   
+}
+body{
+    background-color:
+#F2F2F2 ;
+}
+.margin-p-right{
+    margin-right: 10px;
+}
+
+.section-margin{
+    padding-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 15px;
+}
+   
+.ok-border{
+    color: green;
+    border-radius: 50%;
+    border: solid green;
+    width: 25px;
+    height: 25px;
+    margin-right: 5px;
+    line-height: 24px;
+    display: inline-block;
+    text-align: center;
+    
+}
+.border-button{
+    border-radius: 5px;
+    color: white;
+}
+.blue-button{
+    background-color: rgb(0, 110, 255);
+    border: solid rgb(0, 110, 255);
+}
+.p-margin{
+    margin-top: 10px;
+}
+.gray-button{
+    border: solid gray;
+    color: gray;
+}
+.purple-button{
+    border: solid purple;
+    background-color: purple;
+}
+.no-border{
+    color: red;
+    border-radius: 50%;
+    border: solid red;
+    width: 25px;
+    height: 25px;
+    margin-right: 5px;
+    line-height: 22px;
+    display: inline-block;
+    text-align: center;
+}
+.green-button{
+    border: solid green;
+    background-color: green;
+}
+.orange-button{
+    border: solid orange;
+    background-color: orange;
+}
+.pink-button{
+    border: solid palevioletred;
+    background-color: palevioletred;
+}
